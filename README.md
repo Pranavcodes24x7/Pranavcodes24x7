@@ -140,7 +140,7 @@ Everything here updates on its own. The graph shows a year of contributions, and
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-gitblock.svg" alt="3D contribution calendar" width="100%">
+<img src="./profile-3d-contrib/profile-neon.svg" alt="3D contribution skyline with neon language chart and PR stats" width="100%">
 
 <img src="koi/koi.gif" width="256" alt="A pixel koi drawn from my GitHub activity, made with git-koi">
 

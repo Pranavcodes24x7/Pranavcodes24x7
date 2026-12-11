@@ -26,6 +26,33 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      # Dark neon 3D skyline: tall green towers, neon pie, PR stats
+      - name: Get 3D tool for the neon theme
+        uses: actions/checkout@v4
+        with:
+          repository: yoshi389111/github-profile-3d-contrib
+          ref: v0.9.3
+          path: .p3d
+
+      - name: Make the towers taller
+        run: sed -i 's|Math.log10(cal.contributionCount / 20 + 1) \* 144 + 3|Math.log10(cal.contributionCount / 6 + 1) * 230 + 3|' .p3d/dist/index.js
+
+      - name: 3D neon skyline
+        uses: ./.p3d
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-neon.json
+
+      - name: Neon pie chart and PR stats
+        run: python3 .github/scripts/neon_3d.py profile-3d-contrib/profile-neon.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Remove the 3D tool copy
+        run: rm -rf .p3d
+
       - name: Save generated files
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
