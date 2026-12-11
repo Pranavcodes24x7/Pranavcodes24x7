@@ -2,7 +2,7 @@
 
 <img src="./assets/name-heatmap.svg" alt="PRANAV spelled out in a contribution heatmap grid" width="100%">
 
-<h3>CSE at VIT Chennai. I build full-stack apps and AI tools, and I don't vibe code them.</h3>
+<h3>CSE at VIT Chennai. Building tech that matters.</h3>
 
 <a href="https://pranav-portfolio-one-indol.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=FF4D2E&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;AI+Tools+%26+Voice+Agents;Open+to+Internships;Building+things+that+outlast+a+demo" alt="Full-Stack Developer. AI Tools and Voice Agents. Open to Internships." />
